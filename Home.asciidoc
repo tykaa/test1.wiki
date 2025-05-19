@@ -1,0 +1,4 @@
+Welcome to the test1 wiki!
+git config --global user.name tykaa
+git config --global user.email mounirjibril8@gmail.com
+
